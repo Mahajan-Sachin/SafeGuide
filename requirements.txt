@@ -1,0 +1,15 @@
+streamlit
+langchain
+langchain-groq
+langchain-huggingface
+langchain-chroma
+langchain-community
+langchain-classic
+langgraph
+tavily-python
+python-dotenv
+requests
+pypdf
+chromadb
+sentence-transformers
+pydantic
